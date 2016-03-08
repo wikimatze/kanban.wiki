@@ -30,4 +30,4 @@ backlog|Ready for dev|ongoing|blocked|ready for test|testing|done
 
 
 ## Making Process Policies Explizit
-
+- ähnlich wie Definition of Done
