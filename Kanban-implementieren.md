@@ -20,3 +20,14 @@ backlog|Ready for dev|ongoing|blocked|ready for test|testing|done
 ## Daily
 - Karten analysiert, an die man auch Arbeitet
 - dann auch über Karten reden, die icht angefasst wurden
+
+
+
+## Cadency
+- sind wie Sprint-Review in Scrum
+- brauchen einen festen Zyklus um Feedback zu gelangen
+
+
+
+## Making Process Policies Explizit
+
