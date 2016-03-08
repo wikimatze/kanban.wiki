@@ -12,3 +12,13 @@ Kanban: nicht vorgeschrieben auch nicht verboten; keine Timebox, Board/Card orie
 ## Iterationen
 Scrum: Time-Boxed (1 - 4 Wochen), ungeplante Tasks nicht gut, wenn Sprintziel gefährdet
 Kanban: kontinuierlicher Flow, ungeplante Tasks wilkommen
+
+
+## Metriken und Reports
+Scrum: Burn-Up, Burn-Down
+Kanban: Cumulative Flow Diagram
+
+
+
+# Links
+- http://brodzinski.com/
